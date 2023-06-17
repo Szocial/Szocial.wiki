@@ -52,4 +52,4 @@ Egy mindenkinek az érdekeit figyelembe vevő és azt kielégítő rendszernek a
 
 Ezek pontosabb megfogalmazása szakértői tevékenység, melyet mindenki nyomon követhet, ahhoz hozzájárulhat.
 
-(Eredeti: ['A Szocial' Facebook page](https://www.facebook.com/notes/382369679794236/), 2013)
+(Eredeti: ['A Szocial' Facebook page](https://www.facebook.com/notes/382369679794236/), 2012)
